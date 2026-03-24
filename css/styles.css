@@ -1,0 +1,238 @@
+/* ===========================================
+   Lightship Portfolio — Global Styles
+   =========================================== */
+
+/* --- Reset --- */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Agdasima', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* --- CSS Custom Properties (Design Tokens) --- */
+:root {
+  /* Primary Palette */
+  --teal-deep: #086772;
+  --teal-light: #caeceb;
+  --teal-dark: #1a656d;
+  --teal-dark-alt: #195a61;
+  --teal-mid: #32686f;
+  --teal-mid-alt: #32656f;
+  --teal-blue-dark: #203c49;
+  --teal-card-border: #254b52;
+  --teal-card-glow: #277d87;
+
+  /* Text Colors */
+  --text-purple: #9d799f;
+  --text-blue-green: #8ebcc1;
+  --text-cyan: #b3f7ff;
+  --text-gray: #c9c9c9;
+  --text-near-white: #fff4f4;
+  --text-white-40: rgba(255, 255, 255, 0.4);
+
+  /* Accent Colors */
+  --pink-glow: #f999f8;
+  --pink-glow-20: rgba(249, 153, 248, 0.2);
+  --dark-gray: #333333;
+
+  /* Typography Sizes */
+  --title-huge: 250px;
+  --title-large: 128px;
+  --heading-medium: 40px;
+  --body-large: 32px;
+  --body-medium: 24px;
+
+  /* Layout */
+  --page-width: 1440px;
+}
+
+/* --- Typography --- */
+
+/* Waterline Medium → Abril Fatface (closest free alternative: bold display serif) */
+.font-waterline {
+  font-family: 'Abril Fatface', 'Playfair Display', serif;
+  font-weight: 400;
+}
+
+/* Quincy CF Thin → Cormorant Garamond 300 (closest free alternative: elegant thin serif) */
+.font-quincy {
+  font-family: 'Cormorant Garamond', 'Playfair Display', 'Georgia', serif;
+  font-weight: 300;
+}
+
+/* Agdasima — body text (loaded from Google Fonts) */
+.font-agdasima {
+  font-family: 'Agdasima', sans-serif;
+}
+
+.font-agdasima-bold {
+  font-family: 'Agdasima', sans-serif;
+  font-weight: 700;
+}
+
+/* --- Page Container --- */
+.page {
+  width: var(--page-width);
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+
+/* --- Lightship Title --- */
+.lightship-title {
+  font-family: 'Waterline', 'Playfair Display', serif;
+  font-weight: 500;
+  font-size: var(--title-huge);
+  text-align: center;
+  background: linear-gradient(117.75deg, rgb(17, 22, 23) 24.99%, rgb(41, 94, 100) 98.77%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: normal;
+}
+
+/* --- Pink Glow Line --- */
+.glow-line {
+  position: absolute;
+  height: 11px;
+  border-radius: 20px;
+  pointer-events: none;
+}
+
+.glow-line-bright {
+  background: var(--pink-glow);
+  filter: blur(4.85px);
+}
+
+.glow-line-dim {
+  background: var(--pink-glow-20);
+}
+
+/* --- Section Headings --- */
+.section-heading {
+  font-family: 'Quincy CF', 'Playfair Display', 'Georgia', serif;
+  font-weight: 100;
+  font-size: var(--heading-medium);
+  text-align: center;
+  line-height: normal;
+}
+
+/* --- Body Text --- */
+.body-text {
+  font-family: 'Agdasima', sans-serif;
+  font-weight: 700;
+  font-size: var(--body-large);
+  line-height: normal;
+  letter-spacing: -0.352px;
+}
+
+.body-text-regular {
+  font-family: 'Agdasima', sans-serif;
+  font-weight: 400;
+  font-size: var(--body-large);
+  line-height: normal;
+}
+
+/* --- Cards --- */
+.card-bordered {
+  border: 1px solid var(--teal-dark-alt);
+  border-radius: 20px;
+  padding: 20px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-bordered-white {
+  border: 1px solid white;
+  border-radius: 20px;
+  padding: 20px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* --- Blurred Highlight Box --- */
+.highlight-box {
+  background: var(--teal-dark-alt);
+  filter: blur(9.85px);
+  border-radius: 20px;
+  position: absolute;
+}
+
+.highlight-box-text {
+  position: relative;
+  z-index: 1;
+  font-family: 'Quincy CF', 'Playfair Display', 'Georgia', serif;
+  font-weight: 100;
+  font-size: 32px;
+  color: white;
+  text-align: center;
+}
+
+/* --- Navigation Arrow Button --- */
+.nav-arrow {
+  width: 100px;
+  height: 100px;
+  border: 2px solid var(--teal-dark);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.nav-arrow:hover {
+  opacity: 0.7;
+}
+
+.nav-arrow svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* --- Ocean Glow (bottom ellipse) --- */
+.ocean-glow {
+  position: absolute;
+  bottom: 0;
+  left: 62px;
+  width: 1340px;
+  height: 291px;
+  background: radial-gradient(ellipse at center, rgba(8, 103, 114, 0.6) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* --- Utility Classes --- */
+.absolute { position: absolute; }
+.relative { position: relative; }
+.text-center { text-align: center; }
+.pointer-events-none { pointer-events: none; }
+
+.opacity-16 { opacity: 0.16; }
+.opacity-49 { opacity: 0.49; }
+.opacity-60 { opacity: 0.60; }
+.opacity-70 { opacity: 0.70; }

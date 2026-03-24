@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Fish, Big Fish — Lightship</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Agdasima:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,700;1,300&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <style>
+    .little-fish {
+      width: 1440px;
+      height: 6903px;
+      position: relative;
+      overflow: hidden;
+      margin: 0 auto;
+      box-shadow: 0px 4px 4px rgba(0,0,0,0.25);
+    }
+
+    /* Full-page gradient background */
+    .little-fish .bg-gradient {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: linear-gradient(to bottom, #caeceb 0%, #32686f 72.6%, #203c49 100%);
+      z-index: 0;
+    }
+
+    /* === HEADER BANNER === */
+    .little-fish .header-banner {
+      position: absolute;
+      top: -8px; left: 11px;
+      width: 1438.5px; height: 545px;
+      z-index: 1;
+      cursor: pointer;
+    }
+
+    .little-fish .header-banner img {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+
+    .little-fish .header-title {
+      position: absolute;
+      top: 39.82%;
+      left: 27.32%; right: 30.34%;
+      bottom: 15.96%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 100;
+      font-size: 128px;
+      color: #1a656d;
+      text-align: center;
+      line-height: normal;
+      z-index: 2;
+    }
+
+    /* === SECTION TITLE === */
+    .little-fish .page-title {
+      position: absolute;
+      top: 210px; left: 50%;
+      transform: translateX(-50%);
+      width: 609px;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 100;
+      font-size: 128px;
+      color: #1a656d;
+      text-align: center;
+      line-height: normal;
+      z-index: 2;
+    }
+
+    /* === BUBBLE DECORATIONS === */
+    .bubble {
+      position: absolute;
+      border-radius: 50%;
+      border: 2px solid rgba(25, 90, 97, 0.3);
+      z-index: 1;
+    }
+
+    /* === TEXT BLOCKS (3 columns at y:730) === */
+    .little-fish .text-block {
+      position: absolute;
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      color: #8ebcc1;
+      line-height: normal;
+      z-index: 2;
+    }
+
+    /* === DATA EXAMPLES HEADING === */
+    .little-fish .section-heading {
+      position: absolute;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 100;
+      text-align: center;
+      line-height: normal;
+      z-index: 2;
+    }
+
+    /* === CARD GRID === */
+    .little-fish .card {
+      position: absolute;
+      width: 400px;
+      height: 95px;
+      border: 1px solid #195a61;
+      border-radius: 20px;
+      z-index: 2;
+    }
+
+    .little-fish .card-label {
+      position: absolute;
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 400;
+      font-size: 32px;
+      color: #195a61;
+      text-align: center;
+      z-index: 3;
+    }
+
+    .little-fish .card-desc {
+      position: absolute;
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 400;
+      font-size: 24px;
+      color: #195a61;
+      z-index: 3;
+    }
+
+    /* === ILLUSTRATIONS === */
+    .little-fish .illustration {
+      position: absolute;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* === DARK CONTENT BLOCK === */
+    .little-fish .dark-block {
+      position: absolute;
+      top: 3580px; left: 100px;
+      width: 1240px; height: 686px;
+      background: #333;
+      z-index: 2;
+    }
+
+    /* === CYAN TEXT (on dark bg) === */
+    .little-fish .cyan-text {
+      position: absolute;
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      color: #b3f7ff;
+      line-height: normal;
+      z-index: 3;
+    }
+
+    /* === WHITE BORDERED CARDS (extraction techniques) === */
+    .little-fish .card-white {
+      position: absolute;
+      width: 400px;
+      height: 95px;
+      border: 1px solid white;
+      border-radius: 20px;
+      z-index: 3;
+    }
+
+    .little-fish .card-white-label {
+      position: absolute;
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 400;
+      font-size: 32px;
+      color: white;
+      text-align: center;
+      z-index: 4;
+    }
+
+    /* === WIDE CARDS === */
+    .little-fish .card-wide {
+      position: absolute;
+      width: 820px;
+      height: 95px;
+      border-radius: 20px;
+      z-index: 3;
+    }
+
+    .little-fish .card-wide-tall {
+      position: absolute;
+      width: 820px;
+      height: 119px;
+      border-radius: 20px;
+      z-index: 3;
+    }
+
+    /* Blurred teal background for highlight cards */
+    .blur-bg {
+      background: #195a61;
+      filter: blur(9.85px);
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      border-radius: 20px;
+    }
+
+    .blur-text {
+      position: relative;
+      z-index: 1;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 100;
+      font-size: 32px;
+      color: white;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%; height: 100%;
+      padding: 0 80px;
+    }
+
+    /* === CLOSING QUOTE === */
+    .little-fish .closing-quote {
+      position: absolute;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 100;
+      font-size: 40px;
+      color: white;
+      text-align: center;
+      line-height: normal;
+      z-index: 3;
+    }
+
+    /* === BACK LINK === */
+    .back-link {
+      position: fixed;
+      top: 20px; left: 20px;
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      color: #195a61;
+      z-index: 100;
+      background: rgba(202, 236, 235, 0.8);
+      padding: 8px 16px;
+      border-radius: 20px;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      background: rgba(202, 236, 235, 1);
+    }
+  </style>
+</head>
+<body>
+  <a href="explore.html" class="back-link">&larr; Back</a>
+
+  <div class="little-fish">
+    <!-- Background gradient -->
+    <div class="bg-gradient"></div>
+
+    <!-- === HEADER BANNER === -->
+    <div class="header-banner">
+      <img src="assets/images/d1-header-image.png" alt="Lightship banner">
+      <div class="header-title">Little fish, Big fish.</div>
+    </div>
+
+    <!-- === BUBBLE DECORATIONS (top section) === -->
+    <div class="bubble" style="left:97px; top:745px; width:86px; height:86px;"></div>
+    <div class="bubble" style="left:499px; top:712px; width:86px; height:86px;"></div>
+    <div class="bubble" style="left:940px; top:712px; width:86px; height:86px;"></div>
+    <div class="bubble" style="left:212px; top:692px; width:54px; height:54px;"></div>
+    <div class="bubble" style="left:140px; top:685px; width:34px; height:34px;"></div>
+    <div class="bubble" style="left:560px; top:658px; width:54px; height:54px;"></div>
+    <div class="bubble" style="left:542px; top:624px; width:34px; height:34px;"></div>
+    <div class="bubble" style="left:1085px; top:713px; width:54px; height:54px;"></div>
+    <div class="bubble" style="left:1075px; top:658px; width:34px; height:34px;"></div>
+
+    <!-- === 3 TEXT BLOCKS (y:730) === -->
+    <div class="text-block" style="left:64px; top:730px; width:400px; height:237px;">
+      In the 21st century, technological progress has bled into every aspect of life, the mundane, the regular.
+    </div>
+    <div class="text-block" style="left:528px; top:730px; width:389px; height:237px;">
+      This deep technological creates an excess of consumer and service data: an incredibly extractive commodity that is ironically deemed "Data Exhaust".
+    </div>
+    <div class="text-block" style="left:981px; top:730px; width:400px; height:237px;">
+      An alarming ratio of the worlds population (3/7th) are now computer mediated in most of their daily activities far beyond even workplaces.
+    </div>
+
+    <!-- === ILLUSTRATION: Boat at top-center === -->
+    <div class="illustration" style="left:486px; top:1075px; width:468px; height:343px;">
+      <img src="assets/images/d1-artwork-3-boat.png" alt="" style="width:100%; height:100%; object-fit:contain;">
+    </div>
+
+    <!-- === ILLUSTRATION: Small frames (decorative art) === -->
+    <div class="illustration" style="left:80px; top:912px; width:316px; height:302px; overflow:hidden;">
+      <img src="assets/images/d1-artwork-4.png" alt="" style="width:100%; height:auto;">
+    </div>
+    <div class="illustration" style="left:869px; top:965px; width:543px; height:302px; overflow:hidden;">
+      <img src="assets/images/d1-artwork-6-wide.png" alt="" style="width:100%; height:auto;">
+    </div>
+
+    <!-- === DATA EXAMPLES HEADING === -->
+    <div class="section-heading" style="top:1247px; left:50%; transform:translateX(-50%); width:1240px; font-size:40px; color:#195a61;">
+      Here are some examples of data extracted from your actions..
+    </div>
+
+    <!-- === DATA CARD GRID (Row 1: y=1407) === -->
+    <div class="card" style="left:100px; top:1407px;"></div>
+    <div class="card" style="left:520px; top:1407px;"></div>
+    <div class="card" style="left:940px; top:1407px;"></div>
+    <!-- Row 1 Labels -->
+    <div class="card-label" style="left:140px; top:1427px; width:321px;">Non Market forms of social production online</div>
+    <div class="card-label" style="left:560px; top:1427px; width:321px;">Third Party</div>
+    <div class="card-label" style="left:980px; top:1427px; width:321px;">Economic Transactions</div>
+
+    <!-- Row 1 Descriptions -->
+    <div class="card-desc" style="left:140px; top:1539px; width:321px;">Social media interactions, liesure based digital activities.</div>
+    <div class="card-desc" style="left:559px; top:1539px; width:321px;">Credit scores, inter institutional.</div>
+    <div class="card-desc" style="left:980px; top:1539px; width:321px;">Anything bought and sold by you.</div>
+
+    <!-- === DATA CARD GRID (Row 2: y=1656) === -->
+    <div class="card" style="left:100px; top:1656px;"></div>
+    <div class="card" style="left:520px; top:1656px;"></div>
+    <div class="card" style="left:940px; top:1656px;"></div>
+    <!-- Row 2 Labels -->
+    <div class="card-label" style="left:140px; top:1676px; width:321px;">Sensors, Identification</div>
+    <div class="card-label" style="left:559px; top:1676px; width:321px;">Location, Video</div>
+    <div class="card-label" style="left:980px; top:1676px; width:321px;">Reaction time and Interaction based</div>
+
+    <!-- Row 2 Descriptions -->
+    <div class="card-desc" style="left:140px; top:1775px; width:321px;">Can detect who you are and the condition of your physical health.</div>
+    <div class="card-desc" style="left:559px; top:1539px; width:321px;">Credit scores, inter institutional.</div>
+    <div class="card-desc" style="left:980px; top:1788px; width:321px;">Social media and online games.</div>
+
+    <!-- === ILLUSTRATION: Globe === -->
+    <div class="illustration" style="left:366px; top:1751px; width:737px; height:737px;">
+      <img src="assets/images/d1-artwork-7-globe.png" alt="" style="width:100%; height:100%; object-fit:contain;">
+    </div>
+
+    <!-- === LLM SECTION === -->
+    <div class="section-heading" style="top:2414px; left:50%; transform:translateX(-50%); width:840px; font-size:40px; color:#195a61;">
+      Analysts and LLMs (Large Language Models) carefully stitch this amassed data into intricate user profiles that can predict the users next move with surprising accuracy.
+    </div>
+
+    <!-- === DATA MARKET TEXT BLOCKS (y:2631-2643) === -->
+    <div class="text-block" style="left:61px; top:2643px; width:400px; height:237px;">
+      A new Market is created from this "Data Exhaust".
+    </div>
+    <div class="text-block" style="left:525px; top:2631px; width:389px; height:237px;">
+      Data brokers, third parties aim to buy your data, your everyday mundane movements, to predict your next move to aim for monetisation.
+    </div>
+    <div class="text-block" style="left:940px; top:2631px; width:400px; height:237px;">
+      They act like fish, your data the bait.
+    </div>
+
+    <!-- === ILLUSTRATION: Whale/fish with binary === -->
+    <div class="illustration" style="left:569px; top:2852px; width:302px; height:402px;">
+      <img src="assets/images/d1-artwork-8-whale.png" alt="" style="width:100%; height:100%; object-fit:contain;">
+    </div>
+
+    <!-- === ILLUSTRATION: More art frames === -->
+    <div class="illustration" style="left:95px; top:3174px; width:316px; height:302px; overflow:hidden;">
+      <img src="assets/images/d1-artwork-14.png" alt="" style="width:100%; height:auto;">
+    </div>
+    <div class="illustration" style="left:803px; top:3031px; width:316px; height:302px; overflow:hidden;">
+      <img src="assets/images/d1-artwork-15.png" alt="" style="width:100%; height:auto;">
+    </div>
+
+    <!-- === BIGGER FISH HEADING === -->
+    <div class="section-heading" style="top:3452px; left:50%; transform:translateX(-50%); width:840px; font-size:40px; color:#195a61;">
+      But there are some bigger fish lurking beneath…
+    </div>
+
+    <!-- === DARK CONTENT BLOCK === -->
+    <div class="dark-block"></div>
+
+    <!-- === EYES ILLUSTRATION === -->
+    <div class="illustration" style="left:163px; top:4392px; width:739px; height:744px;">
+      <img src="assets/images/d1-group6-eyes.svg" alt="" style="width:100%; height:100%;">
+    </div>
+
+    <!-- === CYAN TEXT COLUMNS (on dark gradient bg) === -->
+    <div class="cyan-text" style="left:99px; top:4342px; width:400px; height:237px;">
+      First, when a page including Google's and Amazon's trackers loads, the trackers appear to use up to 10MB of data at the user's cost on average.
+    </div>
+    <div class="cyan-text" style="left:520px; top:4492px; width:400px; height:237px;">
+      The data usage and identification of these trackers have become more advanced as the data extraction economy perseveres.. making them even harder and more covert in the digital landscape.
+    </div>
+    <div class="cyan-text" style="left:947px; top:4729px; width:400px; height:237px;">
+      As long as people speak and act in ways that Google can record and turn into data, Google is "formally indifferent" to what they say and do. Their "formal indifference" permits their obsession with gathering data for profit and commodification without regard for the harm done to people, society, or the environment.
+    </div>
+
+    <!-- === EXTRACTION TECHNIQUES HEADING === -->
+    <div class="section-heading" style="top:5203px; left:50%; transform:translateX(-50%); width:840px; font-size:40px; color:#b3f7ff;">
+      Your data might be vulnerable to a multitude of extraction techiniques:
+    </div>
+
+    <!-- === WHITE BORDERED CARDS (extraction techniques) === -->
+    <!-- Row 1 -->
+    <div class="card-white" style="left:101px; top:5388px;"></div>
+    <div class="card-white-label" style="left:141px; top:5408px; width:321px;">Wearable technology with Facial Recognition</div>
+
+    <div class="card-white" style="left:521px; top:5388px;"></div>
+    <div class="card-white-label" style="left:561px; top:5408px; width:321px;">Tracking of Smartphone and Location Data</div>
+
+    <div class="card-white" style="left:941px; top:5388px;"></div>
+    <div class="card-white-label" style="left:981px; top:5408px; width:321px;">Search Data Retention</div>
+
+    <!-- Row 2 -->
+    <div class="card-white" style="left:101px; top:5513px;"></div>
+    <div class="card-white-label" style="left:141px; top:5533px; width:321px;">Covertly bypasssing Security protocalls</div>
+
+    <div class="card-white" style="left:521px; top:5513px;"></div>
+    <div class="card-white-label" style="left:561px; top:5533px; width:321px;">Scanning of mail and messenger apps</div>
+
+    <div class="card-white" style="left:941px; top:5513px;"></div>
+    <div class="card-white-label" style="left:981px; top:5533px; width:321px;">The Capture of voice Commmunications</div>
+
+    <!-- Row 3 (single) -->
+    <div class="card-white" style="left:101px; top:5638px;"></div>
+    <div class="card-white-label" style="left:141px; top:5658px; width:321px;">Unilateral data bundling accross many sites</div>
+
+    <!-- === HIGHLIGHTED BLURRED BOXES === -->
+    <!-- Box 1 -->
+    <div class="card-wide" style="left:521px; top:5777px; position:relative;">
+      <div class="blur-bg"></div>
+      <div class="blur-text">This is used to make a scarily accurate user profile of you.</div>
+    </div>
+
+    <!-- Box 2 -->
+    <div class="card-wide" style="left:101px; top:5967px; position:relative;">
+      <div class="blur-bg"></div>
+      <div class="blur-text">The infrastructure of the web itself is notably built in favour of the surveillance market.</div>
+    </div>
+
+    <!-- Box 3 -->
+    <div class="card-wide-tall" style="left:521px; top:6157px; position:relative;">
+      <div class="blur-bg"></div>
+      <div class="blur-text">The invisibility and domincance of this surveillance system is what makes it so all knowing and all seeing, "The Big Other".</div>
+    </div>
+
+    <!-- === CLOSING QUOTE === -->
+    <div class="closing-quote" style="top:6424px; left:50%; transform:translateX(-50%); width:1029px;">
+      The big Other is only in service of those who sell opportunities to inﬂuence behavior for proﬁt and those who purchase the opportunities.
+    </div>
+
+    <!-- === BOTTOM ILLUSTRATION (faded fish) === -->
+    <div class="illustration" style="left:61px; top:5818px; width:1388px; height:1085px; opacity:0.08;">
+      <img src="assets/images/d1-artwork-10-bg.png" alt="" style="width:100%; height:100%; object-fit:cover; opacity:0.49;">
+    </div>
+    <div class="illustration" style="left:206px; top:6533px; width:512px; height:683px; opacity:0.1;">
+      <img src="assets/images/d1-artwork-9-fish.png" alt="" style="width:100%; height:100%; object-fit:cover; opacity:0.6;">
+    </div>
+    <div class="illustration" style="left:817px; top:6533px; width:512px; height:683px; opacity:0.1;">
+      <img src="assets/images/d1-artwork-9-fish.png" alt="" style="width:100%; height:100%; object-fit:cover; opacity:0.6;">
+    </div>
+  </div>
+</body>
+</html>

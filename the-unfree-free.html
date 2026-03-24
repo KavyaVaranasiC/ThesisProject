@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Unfree Free — Lightship</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Agdasima:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,700;1,300&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <style>
+    .unfree-free {
+      width: 1440px;
+      height: 4876px;
+      position: relative;
+      overflow: hidden;
+      margin: 0 auto;
+      background: linear-gradient(to bottom, #086772 0%, #9d799f 50%, #1a1a2e 100%);
+    }
+
+    .unfree-free .page-title {
+      position: absolute;
+      top: 200px; left: 50%;
+      transform: translateX(-50%);
+      width: 800px;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 100;
+      font-size: 128px;
+      color: white;
+      text-align: center;
+      line-height: normal;
+      filter: blur(1px);
+    }
+
+    .unfree-free .section-heading {
+      position: absolute;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 100;
+      font-size: 40px;
+      text-align: center;
+      line-height: normal;
+      color: #c9c9c9;
+    }
+
+    .unfree-free .body-text {
+      position: absolute;
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: normal;
+    }
+
+    .unfree-free .text-white { color: white; }
+    .unfree-free .text-dim { color: rgba(255,255,255,0.4); }
+
+    .unfree-free .placeholder-note {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 700;
+      font-size: 24px;
+      color: rgba(255,255,255,0.3);
+      text-align: center;
+      width: 600px;
+    }
+
+    .back-link {
+      position: fixed;
+      top: 20px; left: 20px;
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      color: white;
+      z-index: 100;
+      background: rgba(8, 103, 114, 0.8);
+      padding: 8px 16px;
+      border-radius: 20px;
+    }
+    .back-link:hover { background: rgba(8, 103, 114, 1); }
+  </style>
+</head>
+<body>
+  <a href="explore.html" class="back-link">&larr; Back</a>
+
+  <div class="unfree-free">
+
+    <!-- === TITLE === -->
+    <div class="page-title">The Unfree Free</div>
+
+    <!-- === SECTION HEADING === -->
+    <div class="section-heading" style="top:500px; left:100px; width:1240px;">
+      The freedom of the digital world comes at an invisible cost.
+    </div>
+
+    <!-- === CONTENT === -->
+    <!-- Note: This page had minimal metadata from Figma (Desktop-7, node 11:163).
+         The frame was 1440x4876 with no child text nodes visible in the metadata export.
+         Content needs to be populated from the original Figma design when MCP rate limit resets. -->
+
+    <div class="body-text text-dim" style="top:700px; left:100px; width:400px; height:365px;">
+      The digital landscape presents itself as free and open — yet every interaction carries a hidden price. Your data, your attention, your behavioral patterns are all currencies traded without your explicit consent.
+    </div>
+
+    <div class="body-text text-white" style="top:700px; left:939px; width:389px; height:365px;">
+      This paradox of freedom within surveillance defines the modern internet experience — a space that promises liberation but delivers extraction.
+    </div>
+
+    <div class="placeholder-note">
+      [This page requires additional design context from Figma — Desktop-7 frame content was not fully captured due to MCP rate limits. Run get_design_context on node 11:163 when available.]
+    </div>
+
+  </div>
+</body>
+</html>

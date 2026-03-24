@@ -1,0 +1,4 @@
+.fig-extract/
+orchestrator/
+.DS_Store
+node_modules/

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lightship</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Agdasima:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,700;1,300&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <style>
+    /* === Page-specific: Desktop-2 Landing === */
+    .landing {
+      width: 1440px;
+      height: 1024px;
+      background-color: #086772;
+      position: relative;
+      overflow: hidden;
+      margin: 0 auto;
+    }
+
+    /* Wave illustration (top layer) */
+    .landing .waves-top {
+      position: absolute;
+      top: 109px;
+      left: 0;
+      width: 1464px;
+      height: 363px;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .landing .waves-top img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: auto;
+    }
+
+    /* Sailboat illustration */
+    .landing .sailboat {
+      position: absolute;
+      top: 189px;
+      left: 870px;
+      width: 362px;
+      height: 257px;
+      pointer-events: none;
+    }
+
+    .landing .sailboat img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* LIGHTSHIP title */
+    .landing .title-container {
+      position: absolute;
+      top: 153px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 971px;
+      height: 174px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+    }
+
+    .landing .title-text {
+      font-family: 'Abril Fatface', serif;
+      font-weight: 500;
+      font-size: 250px;
+      text-align: center;
+      background: linear-gradient(117.75deg, rgb(17, 22, 23) 24.99%, rgb(41, 94, 100) 98.77%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: normal;
+      text-transform: uppercase;
+      letter-spacing: 8px;
+    }
+
+    /* Pink glow line */
+    .landing .glow-line-1 {
+      position: absolute;
+      top: 222px;
+      left: 0;
+      width: 971px;
+      height: 11px;
+      background: #f999f8;
+      filter: blur(4.85px);
+      border-radius: 20px;
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .landing .glow-line-2 {
+      position: absolute;
+      top: 222px;
+      left: 0;
+      width: 971px;
+      height: 11px;
+      background: rgba(249, 153, 248, 0.2);
+      border-radius: 20px;
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    /* Subtitle */
+    .landing .subtitle {
+      position: absolute;
+      top: 429px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 609px;
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      color: #9d799f;
+      text-align: center;
+      line-height: 1.5;
+      letter-spacing: -0.352px;
+      z-index: 2;
+    }
+
+    /* Arrow navigation button */
+    .landing .arrow-btn {
+      position: absolute;
+      top: 587px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100px;
+      height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 5;
+      cursor: pointer;
+    }
+
+    .landing .arrow-btn-circle {
+      width: 80px;
+      height: 80px;
+      border: 2px solid rgba(17, 22, 23, 0.5);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+    }
+
+    .landing .arrow-btn:hover .arrow-btn-circle {
+      border-color: rgba(17, 22, 23, 0.8);
+      background: rgba(17, 22, 23, 0.1);
+    }
+
+    .landing .arrow-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: none;
+      stroke: rgba(17, 22, 23, 0.6);
+      stroke-width: 2;
+    }
+
+    /* Ocean glow at bottom */
+    .landing .ocean-bottom {
+      position: absolute;
+      bottom: -50px;
+      left: 62px;
+      width: 1340px;
+      height: 291px;
+      pointer-events: none;
+    }
+
+    .landing .ocean-bottom-inner {
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(ellipse at 50% 60%, rgba(6, 80, 88, 0.8) 0%, rgba(8, 103, 114, 0.4) 40%, transparent 70%);
+      border-radius: 50%;
+    }
+  </style>
+</head>
+<body>
+  <div class="landing">
+    <!-- Wave illustration -->
+    <div class="waves-top">
+      <img src="assets/images/untitled-artwork-1-waves.png" alt="">
+    </div>
+
+    <!-- Sailboat illustration -->
+    <div class="sailboat">
+      <img src="assets/images/untitled-artwork-3-boat.png" alt="Sailboat with light">
+    </div>
+
+    <!-- Pink glow line -->
+    <div class="glow-line-1"></div>
+    <div class="glow-line-2"></div>
+
+    <!-- LIGHTSHIP title -->
+    <div class="title-container">
+      <h1 class="title-text">Lightship</h1>
+    </div>
+
+    <!-- Subtitle -->
+    <p class="subtitle">Would you put your feet in the ocean if you knew what lurks beneath the surface?</p>
+
+    <!-- Arrow navigation button -->
+    <a href="intro.html" class="arrow-btn">
+      <div class="arrow-btn-circle">
+        <svg viewBox="0 0 24 24">
+          <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </a>
+
+    <!-- Ocean glow at bottom -->
+    <div class="ocean-bottom">
+      <div class="ocean-bottom-inner"></div>
+    </div>
+  </div>
+</body>
+</html>

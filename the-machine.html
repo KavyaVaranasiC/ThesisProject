@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Surveillance Machine — Lightship</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Agdasima:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,700;1,300&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <style>
+    .the-machine {
+      width: 1440px;
+      height: 2668px;
+      position: relative;
+      overflow: hidden;
+      margin: 0 auto;
+      background: linear-gradient(to bottom, #1a1a2e 0%, #0a0a14 100%);
+    }
+
+    .the-machine .page-title {
+      position: absolute;
+      top: 185px; left: 100px;
+      width: 1240px;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 100;
+      font-size: 96px;
+      color: white;
+      line-height: normal;
+    }
+
+    .the-machine .body-illustration {
+      position: absolute;
+      top: 507px; left: -42px;
+      width: 1382px;
+      height: 1955px;
+      pointer-events: none;
+    }
+
+    .the-machine .body-illustration img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    /* Interactive body point */
+    .the-machine .body-point {
+      position: absolute;
+      width: 176px;
+      height: 176px;
+      border-radius: 50%;
+      border: 2px solid rgba(157, 121, 159, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .the-machine .body-point:hover {
+      border-color: rgba(157, 121, 159, 0.8);
+      background: rgba(157, 121, 159, 0.1);
+    }
+
+    .the-machine .body-point-label {
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      color: #9d799f;
+      text-align: center;
+    }
+
+    .back-link {
+      position: fixed;
+      top: 20px; left: 20px;
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      color: white;
+      z-index: 100;
+      background: rgba(26, 26, 46, 0.8);
+      padding: 8px 16px;
+      border-radius: 20px;
+    }
+    .back-link:hover { background: rgba(26, 26, 46, 1); }
+  </style>
+</head>
+<body>
+  <a href="explore.html" class="back-link">&larr; Back</a>
+
+  <div class="the-machine">
+
+    <!-- === TITLE === -->
+    <h1 class="page-title">The Surveillance Machine</h1>
+
+    <!-- === HUMAN BODY ILLUSTRATION === -->
+    <!-- Uses the purple body illustration from the .fig extract -->
+    <div class="body-illustration">
+      <img src="assets/images/fc3eeda63c3fdaca26ba1d9c4022f5c4000bf233.png" alt="The Surveillance Machine — Human body with brain, heart, and digestive system">
+    </div>
+
+    <!-- === INTERACTIVE BODY POINT (mouth area) === -->
+    <div class="body-point" style="top:849px; left:275px;">
+      <span class="body-point-label">The mouth</span>
+    </div>
+
+  </div>
+</body>
+</html>

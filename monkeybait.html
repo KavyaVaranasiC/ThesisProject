@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MonkeyBait — Lightship</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Agdasima:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,700;1,300&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <style>
+    .monkeybait {
+      width: 1440px;
+      height: 6076px;
+      position: relative;
+      overflow: hidden;
+      margin: 0 auto;
+      background: linear-gradient(to bottom, #086772 0%, #1a1a2e 60%, #0a0a0a 100%);
+    }
+
+    /* Page title */
+    .monkeybait .page-title {
+      position: absolute;
+      top: 276px; left: 50%;
+      transform: translateX(-50%);
+      width: 745px;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 100;
+      font-size: 128px;
+      color: white;
+      text-align: center;
+      line-height: normal;
+      filter: blur(1px);
+    }
+
+    /* Section headings */
+    .monkeybait .section-heading {
+      position: absolute;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 100;
+      font-size: 40px;
+      text-align: center;
+      line-height: normal;
+      color: #c9c9c9;
+    }
+
+    .monkeybait .sub-heading {
+      position: absolute;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 100;
+      font-size: 40px;
+      text-align: center;
+      line-height: normal;
+      color: #c9c9c9;
+    }
+
+    /* Body text */
+    .monkeybait .body-text {
+      position: absolute;
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: normal;
+    }
+
+    .monkeybait .text-white { color: white; }
+    .monkeybait .text-dim { color: rgba(255,255,255,0.4); }
+    .monkeybait .text-cyan { color: #b3f7ff; }
+
+    /* Highlight bars */
+    .monkeybait .highlight-bar {
+      position: absolute;
+      height: 90px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 40px;
+    }
+
+    .monkeybait .highlight-bar-inner {
+      position: relative;
+      z-index: 1;
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      color: white;
+      text-align: center;
+      line-height: normal;
+    }
+
+    .monkeybait .highlight-bar .blur-bg {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: #195a61;
+      filter: blur(9.85px);
+      border-radius: 20px;
+    }
+
+    /* Dark content block */
+    .monkeybait .dark-block {
+      position: absolute;
+      left: 100px;
+      width: 1240px;
+      height: 686px;
+      background: #333;
+    }
+
+    /* Cards */
+    .monkeybait .card {
+      position: absolute;
+      width: 400px;
+      height: 95px;
+      border: 1px solid white;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .monkeybait .card-label {
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 400;
+      font-size: 32px;
+      color: white;
+      text-align: center;
+    }
+
+    /* Back link */
+    .back-link {
+      position: fixed;
+      top: 20px; left: 20px;
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      color: white;
+      z-index: 100;
+      background: rgba(8, 103, 114, 0.8);
+      padding: 8px 16px;
+      border-radius: 20px;
+    }
+    .back-link:hover { background: rgba(8, 103, 114, 1); }
+  </style>
+</head>
+<body>
+  <a href="explore.html" class="back-link">&larr; Back</a>
+
+  <div class="monkeybait">
+
+    <!-- === TITLE === -->
+    <div class="page-title">MonkeyBait</div>
+
+    <!-- === BIG BROTHER VS BIG OTHER === -->
+    <div class="section-heading" style="top:581px; left:100px; width:820px;">
+      Big Brother vs. Big Other
+    </div>
+
+    <!-- === TWO-COLUMN TEXT (surveillance evolution) === -->
+    <div class="body-text text-dim" style="top:781px; left:100px; width:400px; height:365px;">
+      Before the widespread boom of surveillance in the 21st century, Culture and behavior catering to the market was way harder to emulate on the consumer, the gaze one put on themselves, shaped by the rights and wrongs in society shaped and controlled our behavior covertly.
+    </div>
+    <div class="body-text text-white" style="top:781px; left:939px; width:389px; height:365px;">
+      However suddenly, power took a new form. Of unilateral, omnipresent digital surveillence. The big brother who we felt looked at by even when he was not there was changed to the big other, an entity that is watching you even when you do not know,,making itself as invisible as possibe.
+    </div>
+
+    <!-- === IT IS INDIFFERENT === -->
+    <div class="sub-heading" style="top:1292px; left:310px; width:820px;">
+      It is an indifferent, extractive entity.
+    </div>
+
+    <!-- === ATTENTION TO INTENTION === -->
+    <div class="section-heading" style="top:1574px; left:524px; width:820px;">
+      Attention to Intention
+    </div>
+
+    <!-- === HIGHLIGHT BAR: prediction === -->
+    <div class="highlight-bar" style="top:1774px; left:300px; width:816px;">
+      <div class="blur-bg"></div>
+      <div class="highlight-bar-inner">
+        Up until 2 years ago, predicting a users real intent was mostly guesswork. Search history, clicks, dwell time and return rates were used mainly as measurements.
+      </div>
+    </div>
+
+    <!-- === ATTENTION ECONOMY TEXT === -->
+    <div class="body-text text-white" style="top:1884px; left:524px; width:816px; height:365px;">
+      What they did have very accurate metrics on was attention. What brought more clicks, dwell time and returns. This birthed the attention economy, where advertisers and companies used data backed tactics to collect attention, our "eyeballs".
+    </div>
+
+    <!-- === AI INTENT TEXT (two columns) === -->
+    <div class="body-text text-dim" style="top:2277px; left:106px; width:400px; height:365px;">
+      AI provides high personalisation and lessens digital clutter by analysing real-time, personal, and conversational data to anticipate and satisfy user intent before it is expressly expressed, as opposed to businesses pushing items.
+    </div>
+    <div class="body-text text-white" style="top:2277px; left:945px; width:389px; height:365px;">
+      In order to forecast needs based on user data, such as search history, context, and conversation, generative AI and machine learning are essential.
+    </div>
+
+    <!-- === -1 FOR MANKIND === -->
+    <div class="section-heading" style="top:3011px; left:100px; width:820px;">
+      -1 for mankind, +1 for monkeykind
+    </div>
+
+    <!-- === DARK CONTENT BLOCK === -->
+    <div class="dark-block" style="top:3211px;"></div>
+
+    <!-- === HIGHLIGHT BAR: infiltration === -->
+    <div class="highlight-bar" style="top:4028px; left:305px; width:816px;">
+      <div class="blur-bg"></div>
+      <div class="highlight-bar-inner">
+        The widespread infiltration of human intent also affects the participants cognitively, via extracting intent before the user themselves may, causing profiling as well as a narrow stream of biased, bubbled information.
+      </div>
+    </div>
+
+    <!-- === GENERATIONS HEADING === -->
+    <div class="sub-heading" style="top:4210px; left:100px; width:820px; text-align:left;">
+      Generations that have lived under this technological convenience and constraint show..
+    </div>
+
+    <!-- === ISSUE CARDS === -->
+    <div class="card" style="left:100px; top:4392px;">
+      <span class="card-label">Issues with Attention</span>
+    </div>
+    <div class="card" style="left:520px; top:4392px;">
+      <span class="card-label">Issues with Depth of Comprehension</span>
+    </div>
+    <div class="card" style="left:940px; top:4392px;">
+      <span class="card-label">Issues with Critical Reflection</span>
+    </div>
+
+    <!-- === MENTAL HEALTH TEXT (two columns) === -->
+    <div class="body-text text-dim" style="top:4618px; left:100px; width:400px; height:365px;">
+      With the wrong people paying for surveillance technologies, there may be more invasive practices to profile and manipulate users, and hijack their thought processes.
+    </div>
+    <div class="body-text text-white" style="top:4618px; left:939px; width:389px; height:365px;">
+      This has also had a significant effect on the mental health of the user, who's seretonin receptors are abused for the highest possible reaction, as the landscape of the web convolutes itself into more and more radical landscapes.
+    </div>
+
+    <!-- === HIGHLIGHT BAR: formally indifferent === -->
+    <div class="highlight-bar" style="top:5270px; left:305px; width:816px;">
+      <div class="blur-bg"></div>
+      <div class="highlight-bar-inner">
+        "Formally indifferent" businesses have the ability and motivation to set off actions that produce data that may be collected and sold.
+      </div>
+    </div>
+
+    <!-- === HIGHLIGHT BAR: environment === -->
+    <div class="highlight-bar" style="top:5757px; left:322px; width:816px;">
+      <div class="blur-bg"></div>
+      <div class="highlight-bar-inner">
+        Because "formally indifferent" businesses hold this power, it has been utilised to boost consumerism without taking into account the negative environmental effects on our already fragile ecosystems and finite resources.
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ocean - Lightship</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Agdasima:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,700;1,300&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <style>
+    /* === Page-specific: Desktop-5 "The Ocean" === */
+
+    .ocean-page {
+      width: 1440px;
+      height: 4159px;
+      background: linear-gradient(180deg, #32656f 0%, #000000 79%);
+      box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+      position: relative;
+      overflow: hidden;
+      margin: 0 auto;
+    }
+
+    /* --- Back navigation --- */
+    .ocean-page .back-link {
+      position: absolute;
+      top: 24px;
+      left: 40px;
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 400;
+      font-size: 18px;
+      color: rgba(255, 255, 255, 0.5);
+      z-index: 10;
+      transition: color 0.3s ease;
+    }
+
+    .ocean-page .back-link:hover {
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .ocean-page .back-link span {
+      margin-right: 6px;
+    }
+
+    /* --- Title section --- */
+    .ocean-page .title-section {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 500px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ocean-page .title-glow {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -55%);
+      width: 892px;
+      height: 445px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .ocean-page .title-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 100;
+      font-size: 128px;
+      color: #ffffff;
+      filter: blur(2px);
+      text-align: center;
+      line-height: normal;
+      z-index: 1;
+      position: relative;
+    }
+
+    .ocean-page .title-arrow {
+      position: absolute;
+      top: 420px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 76px;
+      height: 168px;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* --- Intro text --- */
+    .ocean-page .intro-text {
+      position: absolute;
+      top: 481px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 900px;
+      font-family: 'Quincy CF', 'Playfair Display', 'Georgia', serif;
+      font-weight: 100;
+      font-size: 40px;
+      color: #c9c9c9;
+      text-align: center;
+      line-height: 1.4;
+      z-index: 2;
+    }
+
+    /* --- Surveillance two-column text --- */
+    .ocean-page .surveillance-section {
+      position: absolute;
+      top: 780px;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      gap: 80px;
+      padding: 0 100px;
+      z-index: 2;
+    }
+
+    .ocean-page .surveillance-col {
+      width: 500px;
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 1.4;
+      letter-spacing: -0.352px;
+    }
+
+    .ocean-page .surveillance-col--left {
+      color: rgba(255, 255, 255, 0.4);
+    }
+
+    .ocean-page .surveillance-col--right {
+      color: #ffffff;
+    }
+
+    /* --- Revenue data section --- */
+    .ocean-page .revenue-section {
+      position: absolute;
+      top: 1098px;
+      left: 0;
+      width: 100%;
+      z-index: 2;
+    }
+
+    .ocean-page .revenue-heading {
+      font-family: 'Quincy CF', 'Playfair Display', 'Georgia', serif;
+      font-weight: 100;
+      font-size: 40px;
+      color: #c9c9c9;
+      text-align: center;
+      line-height: 1.4;
+      margin-bottom: 60px;
+      padding: 0 200px;
+    }
+
+    .ocean-page .revenue-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 0 80px;
+    }
+
+    .ocean-page .revenue-card {
+      width: 400px;
+      height: 95px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: radial-gradient(circle at center, rgba(39, 125, 135, 1) 0%, rgba(34, 69, 76, 0.12) 100%);
+    }
+
+    .ocean-page .revenue-card--google {
+      border: 1px solid #254b52;
+    }
+
+    .ocean-page .revenue-card--facebook,
+    .ocean-page .revenue-card--amazon,
+    .ocean-page .revenue-card--microsoft {
+      border: 1px solid #ffffff;
+    }
+
+    .ocean-page .revenue-card .company-name {
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      color: #ffffff;
+    }
+
+    .ocean-page .revenue-card .revenue-amount {
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      color: #ffffff;
+    }
+
+    .ocean-page .revenue-card .revenue-unit {
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 400;
+      font-size: 20px;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    /* --- Tracking text section --- */
+    .ocean-page .tracking-section {
+      position: absolute;
+      top: 2000px;
+      left: 0;
+      width: 100%;
+      z-index: 2;
+      padding: 0 100px;
+    }
+
+    .ocean-page .tracking-text {
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 1.4;
+      letter-spacing: -0.352px;
+      color: #ffffff;
+      max-width: 900px;
+      margin-bottom: 60px;
+    }
+
+    .ocean-page .tracking-text--dim {
+      color: rgba(255, 255, 255, 0.4);
+    }
+
+    .ocean-page .tracking-arrow {
+      position: absolute;
+      top: 2200px;
+      right: 80px;
+      width: 168px;
+      height: 76px;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .ocean-page .tracking-arrow img {
+      width: 100%;
+      height: 100%;
+      transform: rotate(90deg);
+    }
+
+    /* --- Microsoft text section --- */
+    .ocean-page .microsoft-section {
+      position: absolute;
+      top: 2628px;
+      left: 0;
+      width: 100%;
+      z-index: 2;
+      padding: 0 100px;
+    }
+
+    .ocean-page .microsoft-text {
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 1.4;
+      letter-spacing: -0.352px;
+      color: #ffffff;
+      max-width: 900px;
+    }
+
+    /* --- Closing text section --- */
+    .ocean-page .closing-section {
+      position: absolute;
+      top: 3420px;
+      left: 0;
+      width: 100%;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 140px;
+      height: 739px;
+    }
+
+    .ocean-page .closing-text {
+      font-family: 'Quincy CF', 'Playfair Display', 'Georgia', serif;
+      font-weight: 100;
+      font-size: 40px;
+      color: #fff4f4;
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    /* --- Sea creature illustrations (left side) --- */
+    .ocean-page .sea-creatures {
+      position: absolute;
+      top: 1757px;
+      left: -412px;
+      width: 900px;
+      height: 1400px;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .ocean-page .sea-creature {
+      position: absolute;
+      pointer-events: none;
+    }
+
+    .ocean-page .sea-creature--17 {
+      top: 0;
+      left: 0;
+      width: 800px;
+      height: auto;
+    }
+
+    .ocean-page .sea-creature--18 {
+      top: 34px;
+      left: -76px;
+      width: 750px;
+      height: auto;
+    }
+
+    .ocean-page .sea-creature--19 {
+      top: 200px;
+      left: -40px;
+      width: 700px;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="ocean-page">
+
+    <!-- Back navigation -->
+    <a href="index.html" class="back-link">
+      <span>&larr;</span> Back to explore
+    </a>
+
+    <!-- Title section -->
+    <div class="title-section">
+      <!-- Teal glow ellipse behind title -->
+      <div class="title-glow">
+        <img src="assets/images/d5-ellipse3-glow.svg" alt="">
+      </div>
+      <!-- Blurred title -->
+      <h1 class="title-text">The Ocean</h1>
+    </div>
+
+    <!-- Decorative down-arrow below title -->
+    <div class="title-arrow">
+      <img src="assets/images/d5-group11-arrow.svg" alt="">
+    </div>
+
+    <!-- Intro text -->
+    <p class="intro-text">
+      Deep, somewhere in the Ocean of the internet, you dont know that there is something all seeing, who you cannot see yourself.
+    </p>
+
+    <!-- Surveillance two-column text -->
+    <div class="surveillance-section">
+      <div class="surveillance-col surveillance-col--left">
+        Surveillance mechanisms and Data repositories are the main source of revenue for most of the sofftware you use in your everyday.
+      </div>
+      <div class="surveillance-col surveillance-col--right">
+        These measure your liesure, your work, even when you sleep or who you buy from.
+      </div>
+    </div>
+
+    <!-- Revenue data section -->
+    <div class="revenue-section">
+      <p class="revenue-heading">
+        How much do these companies earn from data mined from you?
+      </p>
+
+      <div class="revenue-grid">
+        <!-- Google -->
+        <div class="revenue-card revenue-card--google">
+          <span class="company-name">Google</span>
+          <span class="revenue-amount">307.39 USD</span>
+          <span class="revenue-unit">(in billions)</span>
+        </div>
+
+        <!-- Facebook -->
+        <div class="revenue-card revenue-card--facebook">
+          <span class="company-name">Facebook</span>
+          <span class="revenue-amount">134.90 USD</span>
+          <span class="revenue-unit">(in billions)</span>
+        </div>
+
+        <!-- Amazon -->
+        <div class="revenue-card revenue-card--amazon">
+          <span class="company-name">Amazon</span>
+          <span class="revenue-amount">574.78 USD</span>
+          <span class="revenue-unit">(in billions)</span>
+        </div>
+
+        <!-- Microsoft -->
+        <div class="revenue-card revenue-card--microsoft">
+          <span class="company-name">Microsoft</span>
+          <span class="revenue-amount">211.91 USD</span>
+          <span class="revenue-unit">(in billions)</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tracking text section -->
+    <div class="tracking-section">
+      <p class="tracking-text">
+        Google dominates the realm of web tracking, with trackers present on almost 100% of the top 10,000 websites. This pervasive presence allows Google to collect vast amounts of user data, enabling highly targeted advertising and comprehensive profiling of online behaviors. Facebook, while slightly less ubiquitous, still maintains a significant tracking footprint across the web, leveraging social plugins and advertising pixels to monitor user activity.
+      </p>
+
+      <p class="tracking-text tracking-text--dim">
+        In essence, web tracking functions as a one-way mirror. The companies behind these trackers can observe, record, and analyze our digital lives in minute detail, while we remain largely unaware of the extent to which our online activities are being monitored and monetized.
+      </p>
+    </div>
+
+    <!-- Decorative rotated arrow at right side -->
+    <div class="tracking-arrow">
+      <img src="assets/images/d5-group13-arrow.svg" alt="">
+    </div>
+
+    <!-- Microsoft text section -->
+    <div class="microsoft-section">
+      <p class="microsoft-text">
+        Microsoft's reach and site reach are increasing slowly but steadily. With its expanding ecosystem of services, from Azure cloud infrastructure to LinkedIn and Bing advertising, Microsoft is quietly building one of the most comprehensive data collection networks in the technology industry.
+      </p>
+    </div>
+
+    <!-- Sea creature illustrations (left side, partially off-screen) -->
+    <div class="sea-creatures">
+      <img class="sea-creature sea-creature--17" src="assets/images/d5-artwork-17.png" alt="">
+      <img class="sea-creature sea-creature--18" src="assets/images/d5-artwork-18.png" alt="">
+      <img class="sea-creature sea-creature--19" src="assets/images/d5-artwork-19.png" alt="">
+    </div>
+
+    <!-- Closing text section -->
+    <div class="closing-section">
+      <p class="closing-text">
+        These extraction activities are disconnected from the user, not allowing the user to surveill the surveiller, creating an imbalance.
+      </p>
+    </div>
+
+  </div>
+</body>
+</html>
