@@ -143,6 +143,13 @@
       z-index: 1;
     }
 
+    /* Background illustrations (below text) */
+    .little-fish .illustration-bg {
+      position: absolute;
+      pointer-events: none;
+      z-index: 0;
+    }
+
     /* === DARK CONTENT BLOCK === */
     .little-fish .dark-block {
       position: absolute;
@@ -359,8 +366,8 @@
       They act like fish, your data the bait.
     </div>
 
-    <!-- === ILLUSTRATION: Whale/fish with binary === -->
-    <div class="illustration" style="left:569px; top:2852px; width:302px; height:402px;">
+    <!-- === ILLUSTRATION: Whale/fish with binary (boosted contrast) === -->
+    <div class="illustration" style="left:569px; top:2852px; width:302px; height:402px; filter: contrast(1.4) brightness(0.85);">
       <img src="assets/images/d1-artwork-8-whale.png" alt="" style="width:100%; height:100%; object-fit:contain;">
     </div>
 
@@ -450,14 +457,14 @@
       The big Other is only in service of those who sell opportunities to inﬂuence behavior for proﬁt and those who purchase the opportunities.
     </div>
 
-    <!-- === BOTTOM ILLUSTRATION (faded fish) === -->
-    <div class="illustration" style="left:61px; top:5818px; width:1388px; height:1085px; opacity:0.08;">
+    <!-- === BOTTOM ILLUSTRATION (faded fish — behind text, z-index: 0) === -->
+    <div class="illustration-bg" style="left:61px; top:5818px; width:1388px; height:1085px; opacity:0.08;">
       <img src="assets/images/d1-artwork-10-bg.png" alt="" style="width:100%; height:100%; object-fit:cover; opacity:0.49;">
     </div>
-    <div class="illustration" style="left:206px; top:6533px; width:512px; height:683px; opacity:0.1;">
+    <div class="illustration-bg" style="left:206px; top:6533px; width:512px; height:683px; opacity:0.1;">
       <img src="assets/images/d1-artwork-9-fish.png" alt="" style="width:100%; height:100%; object-fit:cover; opacity:0.6;">
     </div>
-    <div class="illustration" style="left:817px; top:6533px; width:512px; height:683px; opacity:0.1;">
+    <div class="illustration-bg" style="left:817px; top:6533px; width:512px; height:683px; opacity:0.1;">
       <img src="assets/images/d1-artwork-9-fish.png" alt="" style="width:100%; height:100%; object-fit:cover; opacity:0.6;">
     </div>
   </div>
