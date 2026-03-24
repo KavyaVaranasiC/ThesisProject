@@ -2,3 +2,5 @@
 orchestrator/
 .DS_Store
 node_modules/
+*.fig
+assets/figma-exports/
