@@ -23,7 +23,7 @@
       margin: 0 auto;
     }
 
-    /* Wave illustration (top layer) */
+    /* Wave illustration (top layer — above title) */
     .landing .waves-top {
       position: absolute;
       top: 109px;
@@ -32,6 +32,7 @@
       height: 363px;
       overflow: hidden;
       pointer-events: none;
+      z-index: 4;
     }
 
     .landing .waves-top img {
@@ -42,7 +43,7 @@
       height: auto;
     }
 
-    /* Sailboat illustration */
+    /* Sailboat illustration (above waves) */
     .landing .sailboat {
       position: absolute;
       top: 189px;
@@ -50,6 +51,7 @@
       width: 362px;
       height: 257px;
       pointer-events: none;
+      z-index: 5;
     }
 
     .landing .sailboat img {
@@ -74,8 +76,8 @@
 
     .landing .title-text {
       font-family: 'Abril Fatface', serif;
-      font-weight: 500;
-      font-size: 250px;
+      font-weight: 400;
+      font-size: 168px;
       text-align: center;
       background: linear-gradient(117.75deg, rgb(17, 22, 23) 24.99%, rgb(41, 94, 100) 98.77%);
       -webkit-background-clip: text;
@@ -83,7 +85,8 @@
       background-clip: text;
       line-height: normal;
       text-transform: uppercase;
-      letter-spacing: 8px;
+      letter-spacing: 12px;
+      transform: scaleX(0.85);
     }
 
     /* Pink glow line */
@@ -181,7 +184,7 @@
     .landing .ocean-bottom-inner {
       width: 100%;
       height: 100%;
-      background: radial-gradient(ellipse at 50% 60%, rgba(6, 80, 88, 0.8) 0%, rgba(8, 103, 114, 0.4) 40%, transparent 70%);
+      background: radial-gradient(ellipse at 50% 40%, rgba(4, 60, 66, 0.95) 0%, rgba(6, 80, 88, 0.7) 30%, rgba(8, 103, 114, 0.3) 60%, transparent 80%);
       border-radius: 50%;
     }
   </style>
