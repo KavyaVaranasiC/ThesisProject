@@ -17,31 +17,34 @@
       position: relative;
       overflow: hidden;
       margin: 0 auto;
-      background: linear-gradient(to bottom, #086772 0%, #9d799f 50%, #1a1a2e 100%);
+      background: linear-gradient(to bottom, #9d799f 0%, #086772 35%, #203c49 70%, #0a0a14 100%);
+      box-shadow: 0px 4px 4px rgba(0,0,0,0.25);
     }
 
     .unfree-free .page-title {
       position: absolute;
       top: 200px; left: 50%;
       transform: translateX(-50%);
-      width: 800px;
+      width: 900px;
       font-family: 'Cormorant Garamond', serif;
-      font-weight: 100;
+      font-weight: 300;
       font-size: 128px;
       color: white;
       text-align: center;
       line-height: normal;
       filter: blur(1px);
+      z-index: 2;
     }
 
     .unfree-free .section-heading {
       position: absolute;
       font-family: 'Cormorant Garamond', serif;
-      font-weight: 100;
+      font-weight: 300;
       font-size: 40px;
       text-align: center;
       line-height: normal;
       color: #c9c9c9;
+      z-index: 2;
     }
 
     .unfree-free .body-text {
@@ -50,21 +53,73 @@
       font-weight: 700;
       font-size: 32px;
       line-height: normal;
+      z-index: 2;
     }
 
     .unfree-free .text-white { color: white; }
     .unfree-free .text-dim { color: rgba(255,255,255,0.4); }
 
-    .unfree-free .placeholder-note {
+    .unfree-free .highlight-bar {
       position: absolute;
-      top: 50%; left: 50%;
-      transform: translate(-50%, -50%);
+      height: 90px;
+      border-radius: 20px;
+      z-index: 3;
+    }
+
+    .unfree-free .highlight-bar .blur-bg {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: #195a61;
+      filter: blur(9.85px);
+      border-radius: 20px;
+    }
+
+    .unfree-free .highlight-bar .bar-text {
+      position: relative;
+      z-index: 1;
       font-family: 'Agdasima', sans-serif;
       font-weight: 700;
-      font-size: 24px;
-      color: rgba(255,255,255,0.3);
+      font-size: 32px;
+      color: white;
       text-align: center;
-      width: 600px;
+      line-height: 90px;
+      padding: 0 40px;
+    }
+
+    .unfree-free .dark-block {
+      position: absolute;
+      left: 100px;
+      width: 1240px;
+      height: 686px;
+      background: #333;
+      z-index: 2;
+    }
+
+    .unfree-free .card {
+      position: absolute;
+      width: 400px;
+      height: 95px;
+      border: 1px solid white;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+    }
+
+    .unfree-free .card-label {
+      font-family: 'Agdasima', sans-serif;
+      font-weight: 400;
+      font-size: 32px;
+      color: white;
+      text-align: center;
+    }
+
+    .unfree-free .illustration {
+      position: absolute;
+      pointer-events: none;
+      z-index: 1;
     }
 
     .back-link {
@@ -75,11 +130,11 @@
       font-size: 18px;
       color: white;
       z-index: 100;
-      background: rgba(8, 103, 114, 0.8);
+      background: rgba(157, 121, 159, 0.8);
       padding: 8px 16px;
       border-radius: 20px;
     }
-    .back-link:hover { background: rgba(8, 103, 114, 1); }
+    .back-link:hover { background: rgba(157, 121, 159, 1); }
   </style>
 </head>
 <body>
@@ -90,26 +145,84 @@
     <!-- === TITLE === -->
     <div class="page-title">The Unfree Free</div>
 
-    <!-- === SECTION HEADING === -->
+    <!-- === SECTION 1: The Paradox of Freedom === -->
     <div class="section-heading" style="top:500px; left:100px; width:1240px;">
-      The freedom of the digital world comes at an invisible cost.
+      The paradox of digital freedom
     </div>
 
-    <!-- === CONTENT === -->
-    <!-- Note: This page had minimal metadata from Figma (Desktop-7, node 11:163).
-         The frame was 1440x4876 with no child text nodes visible in the metadata export.
-         Content needs to be populated from the original Figma design when MCP rate limit resets. -->
-
-    <div class="body-text text-dim" style="top:700px; left:100px; width:400px; height:365px;">
-      The digital landscape presents itself as free and open — yet every interaction carries a hidden price. Your data, your attention, your behavioral patterns are all currencies traded without your explicit consent.
+    <div class="body-text text-dim" style="top:680px; left:100px; width:400px; height:365px;">
+      The promise of the internet was one of liberation — free access to information, free communication across borders, free tools for creativity and commerce. For the first time in history, knowledge appeared unshackled.
+    </div>
+    <div class="body-text text-white" style="top:680px; left:939px; width:389px; height:365px;">
+      Yet this freedom was never free. The infrastructure of the web was built by corporations whose revenue models depend on the extraction and monetisation of the very freedom they offered. Every "free" service came with an invisible price tag: your data, your attention, your behavioural patterns.
     </div>
 
-    <div class="body-text text-white" style="top:700px; left:939px; width:389px; height:365px;">
-      This paradox of freedom within surveillance defines the modern internet experience — a space that promises liberation but delivers extraction.
+    <!-- === SECTION 2: The cost of free === -->
+    <div class="section-heading" style="top:1200px; left:100px; width:1240px;">
+      What does "free" really cost?
     </div>
 
-    <div class="placeholder-note">
-      [This page requires additional design context from Figma — Desktop-7 frame content was not fully captured due to MCP rate limits. Run get_design_context on node 11:163 when available.]
+    <div class="card" style="left:100px; top:1380px;">
+      <span class="card-label">Your Behavioural Data</span>
+    </div>
+    <div class="card" style="left:520px; top:1380px;">
+      <span class="card-label">Your Social Graph</span>
+    </div>
+    <div class="card" style="left:940px; top:1380px;">
+      <span class="card-label">Your Psychological Profile</span>
+    </div>
+
+    <div class="card" style="left:100px; top:1510px;">
+      <span class="card-label">Your Location History</span>
+    </div>
+    <div class="card" style="left:520px; top:1510px;">
+      <span class="card-label">Your Purchase Patterns</span>
+    </div>
+    <div class="card" style="left:940px; top:1510px;">
+      <span class="card-label">Your Digital Identity</span>
+    </div>
+
+    <!-- === SECTION 3: The enclosure === -->
+    <div class="section-heading" style="top:1780px; left:100px; width:1240px;">
+      The digital enclosure
+    </div>
+
+    <div class="body-text text-white" style="top:1960px; left:100px; width:400px; height:365px;">
+      What was once an open commons has been systematically enclosed. Walled gardens replaced open protocols. Algorithmic feeds replaced chronological timelines. Personalisation replaced serendipity. The user became the product, and the product was sold to the highest bidder.
+    </div>
+    <div class="body-text text-dim" style="top:1960px; left:939px; width:389px; height:365px;">
+      This enclosure mirrors historical patterns of commons privatisation — except the resource being enclosed is not land or water, but human experience itself. Every thought you share, every connection you make, every moment of leisure is captured, quantified, and commodified.
+    </div>
+
+    <!-- === DARK CONTENT BLOCK === -->
+    <div class="dark-block" style="top:2500px;"></div>
+
+    <!-- === SECTION 4: Breaking free === -->
+    <div class="section-heading" style="top:3350px; left:100px; width:1240px;">
+      Can we reclaim the commons?
+    </div>
+
+    <div class="body-text text-dim" style="top:3530px; left:100px; width:400px; height:365px;">
+      The architecture of surveillance is not inevitable. It was designed, built, and maintained by human choices. Open-source alternatives exist. Decentralised protocols are emerging. Privacy-respecting tools are available. The question is not whether alternatives are possible, but whether we have the collective will to adopt them.
+    </div>
+    <div class="body-text text-white" style="top:3530px; left:939px; width:389px; height:365px;">
+      True digital freedom requires not just the absence of cost, but the presence of autonomy — the right to know what is collected, to control how it is used, and to exist in digital spaces without being reduced to a data point in someone else's profit equation.
+    </div>
+
+    <!-- === HIGHLIGHT BAR === -->
+    <div class="highlight-bar" style="left:310px; top:4100px; width:820px;">
+      <div class="blur-bg"></div>
+      <div class="bar-text">The "free" internet is the most expensive thing you never paid for.</div>
+    </div>
+
+    <!-- === CLOSING === -->
+    <div class="section-heading" style="top:4400px; left:50%; transform:translateX(-50%); width:1029px; color:#fff4f4;">
+      Freedom without privacy is not freedom at all — it is a performance under perpetual observation.
+    </div>
+
+    <!-- === BACKGROUND ILLUSTRATION === -->
+    <div class="illustration" style="left:900px; top:600px; width:500px; height:500px; opacity:0.08;">
+      <img src="assets/images/chalk-shells.png" alt="" style="width:100%; height:100%; object-fit:cover;">
     </div>
 
   </div>

@@ -211,63 +211,61 @@
       transform: rotate(-6deg);
     }
 
-    /* Shell 2: "The Ocean" */
+    /* Shell 2: "The Ocean" — center, with horizontal spiral shell */
     .explore .shell-2 {
-      left: 316px;
-      top: 355px;
-      width: 215px;
-      height: 203px;
+      left: 380px;
+      top: 310px;
+      width: 220px;
+      height: 180px;
     }
 
     .explore .shell-2 .shell-label {
-      bottom: -8px;
+      bottom: -30px;
       left: 50%;
-      transform: translateX(-50%) rotate(-4deg);
+      transform: translateX(-50%);
     }
 
-    /* Shell 3: "The Unfree Free" */
+    /* Shell 3: "The Unfree Free" — upper right, scallop shell */
     .explore .shell-3 {
-      left: 549px;
-      top: 347px;
-      width: 196px;
-      height: 206px;
+      left: 720px;
+      top: 220px;
+      width: 220px;
+      height: 220px;
     }
 
     .explore .shell-3 .shell-label {
-      bottom: -8px;
-      left: 50%;
-      transform: translateX(-50%) rotate(3deg);
+      top: -30px;
+      left: 0;
     }
 
-    /* Shell 4: "The Machine" */
+    /* Shell 4: "The Machine" — lower right, conch shell */
     .explore .shell-4 {
-      left: 491px;
-      top: 532px;
-      width: 249px;
-      height: 250px;
+      left: 700px;
+      top: 530px;
+      width: 200px;
+      height: 260px;
     }
 
     .explore .shell-4 .shell-label {
-      bottom: 10px;
-      left: 50%;
-      transform: translateX(-50%) rotate(-5deg);
+      top: -30px;
+      left: 0;
     }
 
-    /* Shell 5: "Monkey-Bait" */
+    /* Shell 5: "Monkey-Bait" — lower center-left */
     .explore .shell-5 {
-      left: 221px;
-      top: 580px;
-      width: 238px;
-      height: 251px;
+      left: 340px;
+      top: 620px;
+      width: 180px;
+      height: 190px;
     }
 
     .explore .shell-5 .shell-label {
-      bottom: 16px;
+      bottom: -30px;
       left: 50%;
-      transform: translateX(-50%) rotate(6deg);
+      transform: translateX(-50%);
     }
 
-    /* Shell image wrapper — uses overflow:hidden + CSS transforms to crop from sheet */
+    /* Shell image wrapper */
     .explore .shell-image {
       width: 100%;
       height: 100%;
@@ -281,37 +279,28 @@
       max-width: none;
     }
 
-    /* The Ocean shell — horizontal spiral (crop from shell sheet) */
-    .explore .shell-2 .shell-image {
-      transform: rotate(-8deg);
-    }
+    /* The Ocean — crop the horizontal spiral shell region from chalk sheet */
     .explore .shell-2 .shell-image img {
-      width: 873%;
-      height: 531%;
-      left: -689%;
-      top: -302%;
+      width: 600%;
+      height: 600%;
+      left: -10%;
+      top: -380%;
     }
 
-    /* The Unfree Free shell — scallop fan (crop from shell sheet) */
-    .explore .shell-3 .shell-image {
-      transform: rotate(5deg);
-    }
+    /* The Unfree Free — crop the scallop/fan shell region */
     .explore .shell-3 .shell-image img {
-      width: 550%;
-      height: 476%;
-      left: -126%;
-      top: -82%;
+      width: 500%;
+      height: 500%;
+      left: -340%;
+      top: -10%;
     }
 
-    /* The Machine shell — conch (crop from shell sheet) */
-    .explore .shell-4 .shell-image {
-      transform: rotate(2deg);
-    }
+    /* The Machine — crop the conch shell region */
     .explore .shell-4 .shell-image img {
-      width: 529%;
-      height: 523%;
-      left: -320%;
-      top: -73%;
+      width: 500%;
+      height: 500%;
+      left: -10%;
+      top: -10%;
     }
 
     /* Ocean glow at bottom */
@@ -371,26 +360,26 @@
         <span class="shell-label">Little Fish, Big Fish.</span>
       </a>
 
-      <!-- Shell 2: The Ocean -->
+      <!-- Shell 2: The Ocean — chalk spiral shell -->
       <a href="the-ocean.html" class="shell-link shell-2">
         <div class="shell-image">
-          <img src="assets/images/d4-shell-3.png" alt="The Ocean">
+          <img src="assets/images/chalk-shells.png" alt="The Ocean">
         </div>
         <span class="shell-label">The Ocean</span>
       </a>
 
-      <!-- Shell 3: The Unfree Free -->
+      <!-- Shell 3: The Unfree Free — chalk scallop shell -->
       <a href="the-unfree-free.html" class="shell-link shell-3">
         <div class="shell-image">
-          <img src="assets/images/d4-shell-3.png" alt="The Unfree Free">
+          <img src="assets/images/chalk-shells.png" alt="The Unfree Free">
         </div>
         <span class="shell-label">The Unfree Free</span>
       </a>
 
-      <!-- Shell 4: The Machine -->
+      <!-- Shell 4: The Machine — chalk conch shell -->
       <a href="the-machine.html" class="shell-link shell-4">
         <div class="shell-image">
-          <img src="assets/images/d4-shell-3.png" alt="The Machine">
+          <img src="assets/images/chalk-shells.png" alt="The Machine">
         </div>
         <span class="shell-label">The Machine</span>
       </a>
