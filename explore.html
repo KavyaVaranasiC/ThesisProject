@@ -159,127 +159,77 @@
       z-index: 4;
     }
 
-    /* Individual shell navigation link */
+    /* Individual shell navigation link — flex column chains image + label */
     .explore .shell-link {
       position: absolute;
-      display: block;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
       cursor: pointer;
-      overflow: hidden;
       transition: transform 0.3s ease, filter 0.3s ease;
     }
 
     .explore .shell-link:hover {
-      transform: scale(1.05);
-      filter: brightness(1.2);
+      transform: scale(1.08);
+      filter: brightness(1.15);
     }
 
-    .explore .shell-link img {
+    .explore .shell-link .shell-image {
+      display: block;
+    }
+
+    .explore .shell-link .shell-image img {
       width: 100%;
       height: 100%;
       object-fit: contain;
     }
 
     .explore .shell-link .shell-label {
-      position: absolute;
       font-family: 'Agdasima', sans-serif;
       font-weight: 700;
       font-size: 24px;
       color: #ffffff;
       white-space: nowrap;
-      pointer-events: none;
       text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+      margin-top: 8px;
     }
 
-    /* Shell 1: "Little Fish, Big Fish." — large spiky shell, far left */
+    /* Shell 1: "Little Fish, Big Fish." — large conch, far left */
     .explore .shell-1 {
-      left: -29px;
-      top: 217px;
-      width: 352px;
-      height: 446px;
+      left: 20px;
+      top: 220px;
     }
+    .explore .shell-1 .shell-image { width: 280px; height: 350px; }
+    .explore .shell-1 { transform: rotate(-8deg); }
+    .explore .shell-1:hover { transform: rotate(-8deg) scale(1.08); }
 
-    .explore .shell-1:hover {
-      transform: scale(1.05) rotate(-13.96deg);
-    }
-
-    .explore .shell-1 .shell-image {
-      transform: rotate(-13.96deg);
-    }
-
-    .explore .shell-1 .shell-label {
-      bottom: 60px;
-      left: 140px;
-      transform: rotate(-6deg);
-    }
-
-    /* Shell 2: "The Ocean" — center area */
+    /* Shell 2: "The Ocean" — center, between Little Fish and right text */
     .explore .shell-2 {
-      left: 380px;
-      top: 280px;
-      width: 200px;
-      height: 200px;
+      left: 430px;
+      top: 340px;
     }
+    .explore .shell-2 .shell-image { width: 180px; height: 180px; }
 
-    .explore .shell-2 .shell-label {
-      bottom: -30px;
-      left: 50%;
-      transform: translateX(-50%);
-    }
-
-    /* Shell 3: "The Unfree Free" — upper right */
+    /* Shell 3: "The Unfree Free" — right side, above description */
     .explore .shell-3 {
-      left: 680px;
-      top: 200px;
-      width: 220px;
-      height: 220px;
+      left: 640px;
+      top: 210px;
     }
+    .explore .shell-3 .shell-image { width: 170px; height: 170px; }
 
-    .explore .shell-3 .shell-label {
-      top: -30px;
-      left: 0;
-    }
-
-    /* Shell 4: "The Machine" — lower right */
+    /* Shell 4: "The Machine" — lower right, below description */
     .explore .shell-4 {
-      left: 680px;
-      top: 520px;
-      width: 200px;
-      height: 260px;
+      left: 620px;
+      top: 680px;
     }
-
-    .explore .shell-4 .shell-label {
-      bottom: -30px;
-      left: 50%;
-      transform: translateX(-50%);
-    }
+    .explore .shell-4 .shell-image { width: 160px; height: 210px; }
 
     /* Shell 5: "Monkey-Bait" — lower center-left */
     .explore .shell-5 {
-      left: 340px;
-      top: 590px;
-      width: 180px;
-      height: 190px;
+      left: 350px;
+      top: 620px;
     }
-
-    .explore .shell-5 .shell-label {
-      bottom: -30px;
-      left: 50%;
-      transform: translateX(-50%);
-    }
-
-    /* Shell image wrapper */
-    .explore .shell-image {
-      width: 100%;
-      height: 100%;
-      display: block;
-    }
-
-    .explore .shell-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      /* brightness baked into image files now */
-    }
+    .explore .shell-5 .shell-image { width: 120px; height: 120px; }
 
     /* Ocean glow at bottom */
     .explore .ocean-bottom {
